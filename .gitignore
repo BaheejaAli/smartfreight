@@ -1,0 +1,32 @@
+# Secrets — never commit (only .env.example)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+keys/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.egg-info/
+
+# Node / React
+node_modules/
+dist/
+coverage/
+*.log
+
+# Editors / OS
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store

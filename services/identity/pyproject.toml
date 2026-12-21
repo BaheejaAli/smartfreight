@@ -1,0 +1,16 @@
+[project]
+name = "identity"
+version = "0.1.0"
+description = "SmartFreight Identity service: users, roles, JWT, email OTP"
+readme = "README.md"
+authors = [
+    { name = "BaheejaAli", email = "baheejaali3@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.3",
+    "uvicorn[standard]>=0.58.0",
+]
+
+
+
